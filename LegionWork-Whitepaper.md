@@ -29,14 +29,35 @@ v0.1 - July 14th 2015
 LegionWork is a platform that allows individuals to donate time to charitable causes or to work directly in exchange for goods and services from participating merchants. 
 
 ## Market Need
+Crowdsourced microwork is not a new field. Neither is an online wallets. There are no services that combine the two services. Microwork providers are usually restricted to specific regions due to various hiring restrictions. Online wallets are typically only useful to people who already have bank accounts or who find alternative ways to fund their account by converting funds with complicated procedures. 
+
+This will be the first payment platform that allows users to build a wallet balance directly from their time and labor.
 
 ## Competition
+Amazon Mechanical Turk allows workers to choose and perform simple tasks online, reporting directly though the platform to receive payments in exchange. A task can be as complex as algorithm writing or as simple as labelling photos or videos, describing products, or transcribing scanned documents. Employers submit tasks and set their own payments, which are often pennies for each task. This crowdsourcing project was initiated by Amazon as a way for users to find duplicate webpages, and soon it became a service for individuals to contract computer programmers and other individuals to finish tasks that computers are unable to accomplish. Since then this project has expanded from its original form; nowadays, there are people who will complete various Mechanical Turk projects as extra income on the side.
+
+LiveOps uses a distributed network of people to run a "Cloud Call Center", a virtual call center or contact center: contracted workers can answer calls and provide other call center facilities without the need for the physical building or equipment of a traditional call center. The Red Cross utilized this system successfully during Hurricane Katrina in 2005, to process 17,000+ calls without having to open or hire staff for a call center.
+
+A similar model is used by text message question-answering services like 63336. Researchers connect with the service at home and receive questions as they are submitted.
+
+InnoCentive allows businesses to post problems and offer payment for answers. These questions are often far less simple than tasks posted on services like Mechanical Turk, and the payments are accordingly higher. For example: "Think you can find a way to prevent orange juice stored in see-through bottles from turning brown? There may be $20,000 in it for you."
+
+Samasource is a non-profit organization that allows people living in poverty the opportunity to complete microwork for a living wage. The service specializes in online content moderation, digital transcription, and data gathering and promotion.
+
+All of these crowdsourced microwork platforms pay the worker directly. There are no platforms that let the users exchange their time for goods and services and there are no platforms that allow users to perform work on behalf of a charity. 
 
 ## Businesses
+Any and every business is welcome to use the payment platform. LegionWork does not ask what the nature of the business is and it doesn't verify any business supplied information. All we require is a bitcoin address to send payments to.
 
 ## Workers
+Any and every individual is welcome to use the platform to participate in work. Since we do not need to interface with the legacy banking system, we do not need to identify users. 
 
 ## Worker Suitability
+Workers can optionally prove information about themselves to show specializations or expertise on their profile, which can unlock more advanced tasks, but their identity and specifics about those verified specializations is never shared with businesses or employers. 
+
+Workers can also take aptitude tests or provide confidential demographic information which will be used to grant them access to jobs restricted to those demographics. This confidential information will never be shared with anyone, and in fact may not be kept after the verification is complete. 
+
+User submitted information that requires human processing is verified through the LegionWork platform itself. The users pay for the processing of the information by working the same amount of time that it takes to verify the information. 
 
 ## Employers
 
