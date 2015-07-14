@@ -26,6 +26,7 @@ v0.1 - July 14th 2015
 ---
 
 ## LegionWork Overview
+LegionWork is a platform that allows individuals to donate time to charitable causes or to work directly in exchange for goods and services from participating merchants. 
 
 ## Market Need
 
@@ -71,5 +72,7 @@ All publicly accessible sites and API's will be behind Cloudflare for varying le
 The public API security level will routinely be set to "Essentially Off". The dynamic site will routinely be set to "Medium" and the static site will be set to "Essentially Off"
 
 In the database, all data will be encrypted with bcrypt using keys stored in environmental variables on the API servers. The key used to encrypt each piece of data will be identified with a unique identifier allowing for regular and automated key rotation. 
+
+The infrastructure will be routinely monitored and will add additional RethinkDB or API or Web servers as necessary to deal with load requirements. 
 
 ## Financial Projections
