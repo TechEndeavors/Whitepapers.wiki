@@ -3,7 +3,7 @@ v0.1 - July 14th 2015
 
 ### Table of Contents
 
-* [[LegionWork Overview|legionwork-overview]]
+* [[LegionWork Overview|#legionwork-overview]]
 * [[Market Need|market-need]]
 * [[Competition|competition]]
 * [[Businesses|businesses]]
