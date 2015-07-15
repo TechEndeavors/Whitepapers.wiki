@@ -29,7 +29,7 @@ v0.1 - July 14th 2015
 LegionWork is a platform that allows individuals to donate time to charitable causes or to work directly in exchange for goods and services from participating merchants. 
 
 ## Market Need
-Crowdsourced microwork is not a new field. Neither is an online wallets. There are no services that combine the two services. Microwork providers are usually restricted to specific regions due to various hiring restrictions. Online wallets are typically only useful to people who already have bank accounts or who find alternative ways to fund their account by converting funds with complicated procedures. 
+Crowdsourced microwork is not a new field. Neither are online wallets that store values. There are no services that combine the two. Microwork providers are usually restricted to specific regions due to various hiring restrictions. Online wallets are typically only useful to people who already have bank accounts or who find alternative ways to fund their account by converting funds with complicated procedures. 
 
 This will be the first payment platform that allows users to build a wallet balance directly from their time and labor.
 
@@ -62,20 +62,32 @@ Workers can also take aptitude tests or provide confidential demographic informa
 User submitted information that requires human processing is verified through the LegionWork platform itself. The users pay for the processing of the information by working the same amount of time that it takes to verify the information. 
 
 ## Employers
+In the beginning, LegionWork will require employers to purchase credits to list microtasks by using Bitcoin. Employers that are also Businesses that provide goods and services can build a credit balance based on their customers transactions through the platform. We will open up purchasing of credits using other payment methods eventually, but it'll likely require a higher level of account verification.  
 
 ## Charities
+Verified charities can submit microwork to be performed with a 0 payment value and microworkers can choose to perform the tasks gratis. Charities can also receive cashed out minutes as donations that are converted to BTC. 
 
 ## Seeding the Service
+Most successful platforms seed their ecosystem with content in order to make users not feel like it's a ghost-town. LegionWork is no different. The good news is that there is plenty of things to seed the service with that will benefit LegionWork directly. Account verification tasks can be outsourced to our own workers, as well as marketing and PR tasks. Additionally, microwork tasks can be used to have workers contact potential sites and services as well as research and contact potential sources of microwork. 
 
 ## Anticipated Difficulties
+The development of this can be done with a low burn rate, but LegionWork will require external funding or crowdfunding to pay for the seeded work that we wish users to perform. 
 
 ## Payment Channels
+Initially, purchase of work tokens and payment distribution to businesses, services, and charities will be with Bitcoin. We can explore other payment channels at a later point. 
 
 ## Internal Currency
+In order to prevent the appearance that users are earning an actual currency for regulatory reasons, everything will be denominated in time, represented by a token. If an employer has a task that they believe will average 5 minutes to complete, they need to buy 5 minutes worth of tokens in order to list the job in the queue. The worker that accepts and completes the job will receive 5 minutes worth of tokens for their effort. 
+
+At the moment, we're unsure if the token will be on the Counterparty, Mastercoin, Nxt, or NuBits platform.
 
 ## Purchasing Time
+Employers can purchase tokens on exchanges. There will also be a friendly site to allow employers to directly purchase tokens. 
+
+Merchants that receive tokens can choose to automatically convert them at the going exchange rate to BTC automatically, but they can also choose to keep some tokens in their own internal wallet in order to list microwork tasks in the queue. 
 
 ## Selling Time
+Anybody who has tokens can sell them on open exchanges. 
 
 ## Job Validation
 
