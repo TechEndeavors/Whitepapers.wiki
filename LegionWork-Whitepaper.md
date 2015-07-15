@@ -90,6 +90,19 @@ Merchants that receive tokens can choose to automatically convert them at the go
 Anybody who has tokens can sell them on open exchanges. 
 
 ## Job Validation
+If employers are ever going to trust the platform, they need to know that the jobs that they submit into the queue are accomplished professionally and correctly. 
+
+There are several ways to accomplish this. 
+
+First of all, employers can choose minimum qualifications or demographic requirements for the workers allowed to process their job. 
+
+The tasks that workers accomplish are sometimes assigned to a second worker for a spot check of the quality. 
+
+When a worker finishes a task, the payment is placed into a pending balance until either the employer flags the task as complete, a second worker does a spot check and accepts the quality of the work, or a period of time passes. The period of time is variable depending on the difficulty of the task, the experience of the worker, and the previous task quality results of the worker. 
+
+Employers can flag jobs that they believe were done incorrectly or with low quality and those reports are checked by other workers. 
+
+Workers can choose to set aside a piece of their tasks value to trigger more frequent verification checks by different workers if they wish to have their earned time be approved more quickly. 
 
 ## Paying Invoices
 
