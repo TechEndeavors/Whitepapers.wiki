@@ -19,7 +19,7 @@ v0.1 - July 14th 2015
 * [Selling Time](#selling-time)
 * [Job Validation](#job-validation)
 * [Paying Invoices](#paying-invoices)
-* [Development Schedule](#development-schedule)
+* [Development and Launch Schedule](#development-and-launch-schedule)
 * [Infrastructure](#infrastructure)
 * [Financial projections](#financial-projections)
 
@@ -105,8 +105,33 @@ Employers can flag jobs that they believe were done incorrectly or with low qual
 Workers can choose to set aside a piece of their tasks value to trigger more frequent verification checks by different workers if they wish to have their earned time be approved more quickly. 
 
 ## Paying Invoices
+When a user is on a merchants site and starts an order, the merchant site submits the price of the goods or services and specifies the currency to the LegionWork API. The user is redirected to a checkout page where the quantity of work required for the purchase is displayed as well as how much work the user has completed that has not been exchanged yet. 
 
-## Development Schedule
+If the user doesn't have enough time in their bank to complete the purchase, and if the merchant has authorized partial lay-away, they user can apply a portion of their funds to keep the order open until they've completed enough work to finish the transaction or until the merchant-assigned expiration period has passed. If the merchant expiration period passes, the reserved time is released back to the users bank.  
+
+If the merchant has authorized complete lay-away, the user can keep the order open until they've completed enough work to finish the transaction or until the merchant-assigned expiration period has passed. 
+
+If the merchant has not authorized lay-away and the user doesn't have enough time in their available bank, the user is informed and that their balance isn't high enough and the order canceled. 
+
+## Development and Launch Schedule
+1. Approach potential merchants of note
+2. Approach potential employers of note
+3. Approach potential charities of note
+4. Build user authentication and profile system
+5. Build job submission system API core
+6. Build job acceptance and processing system API core
+7. Build wallet core
+8. Invite alpha workers
+9. Get permission to use merchants, employers, and charities names during crowdfunding drive
+10. Start crowdfunding campaign
+11. Create microtasks for beta workers to advertise and campaign for the crowdfunding
+12. Build employer task funding system
+13. Build wallet payment system
+14. End crowdfunding campaign
+15. Build merchant payment system
+16. Build wallet withdrawal system
+17. Invite crowdfunding participants to participate in beta
+18. Launch
 
 ## Infrastructure
 LegionWork is being built API-first. The API is powered by the Lumen framework processed by HHVM, backed by a cluster of RethinkDB servers. There are two clusters of API servers. The first cluster is an publicly accessible API behind a HAProxy server hosted at AWS. The second API cluster is a private internally accessible API behind an internal HAProxy server, behind a firewall, hosted at another provider such as Rackspace.
