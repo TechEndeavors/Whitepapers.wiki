@@ -150,3 +150,6 @@ In the database, all data will be encrypted with bcrypt using keys stored in env
 The infrastructure will be routinely monitored and will add additional RethinkDB or API or Web servers as necessary to deal with load requirements. 
 
 ## Financial Projections
+Unknown at the moment. The microwork industry is currently a 400+ million dollar a year industry, but it is mostly limited to US and Indian residents. By being open to workers all over the world, we can increase the labor pool. The question is if the task pool can expand at the same rate, despite machine learning and botnets. 
+
+More on this later. 
