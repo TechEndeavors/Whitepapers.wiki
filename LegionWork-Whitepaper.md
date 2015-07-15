@@ -124,14 +124,15 @@ If the merchant has not authorized lay-away and the user doesn't have enough tim
 8. Invite alpha workers
 9. Get permission to use merchants, employers, and charities names during crowdfunding drive
 10. Start crowdfunding campaign
-11. Create microtasks for beta workers to advertise and campaign for the crowdfunding
+11. Create microtasks for alpha workers to advertise and campaign for the crowdfunding
 12. Build employer task funding system
 13. Build wallet payment system
 14. End crowdfunding campaign
 15. Build merchant payment system
 16. Build wallet withdrawal system
 17. Invite crowdfunding participants to participate in beta
-18. Launch
+18. Create microtasks for beta workers to approach potential merchants, employers, and charities
+19. Launch
 
 ## Infrastructure
 LegionWork is being built API-first. The API is powered by the Lumen framework processed by HHVM, backed by a cluster of RethinkDB servers. There are two clusters of API servers. The first cluster is an publicly accessible API behind a HAProxy server hosted at AWS. The second API cluster is a private internally accessible API behind an internal HAProxy server, behind a firewall, hosted at another provider such as Rackspace.
