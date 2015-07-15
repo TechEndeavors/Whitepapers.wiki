@@ -1,5 +1,5 @@
 #LegionWork Whitepaper
-v0.1 - July 14th 2015
+v0.16 - July 14th 2015
 
 ### Table of Contents
 
