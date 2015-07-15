@@ -47,7 +47,9 @@ Samasource is a non-profit organization that allows people living in poverty the
 All of these crowdsourced microwork platforms pay the worker directly. There are no platforms that let the users exchange their time for goods and services and there are no platforms that allow users to perform work on behalf of a charity. 
 
 ## Businesses
-Any and every business is welcome to use the payment platform. LegionWork does not ask what the nature of the business is and it doesn't verify any business supplied information. All we require is a bitcoin address to send payments to.
+Any and every business is welcome to use the payment platform. LegionWork does not ask what the nature of the business is and it doesn't verify any business supplied information. All we require is a bitcoin address to send payments to. In the future, we might offer other settlement options.
+
+In order to use LegionWork as a payment system, the merchant will need to use our payment gateway API. We intend to have several shopping cart plugins available.
 
 ## Workers
 Any and every individual is welcome to use the platform to participate in work. Since we do not need to interface with the legacy banking system, we do not need to identify users. 
