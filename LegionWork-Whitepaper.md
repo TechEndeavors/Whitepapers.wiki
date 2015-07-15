@@ -32,7 +32,7 @@ LegionWork is a platform that allows individuals to donate time to charitable ca
 ## Market Need
 Crowdsourced microwork is not a new field. Neither are online wallets that store values. There are no services that combine the two. Microwork providers are usually restricted to specific regions due to various hiring restrictions. Online wallets are typically only useful to people who already have bank accounts or who find alternative ways to fund their account by converting funds with complicated procedures. 
 
-This will be the first payment platform that allows users to build a wallet balance directly from their time and labor.
+This will be the first payment platform that allows users to build a wallet balance directly from their time and labor. In essence, it's what's called a "Barter Exchange", but allows credits to be purchased by the people who list work in the job queue. 
 
 ## Competition
 Amazon Mechanical Turk allows workers to choose and perform simple tasks online, reporting directly though the platform to receive payments in exchange. A task can be as complex as algorithm writing or as simple as labelling photos or videos, describing products, or transcribing scanned documents. Employers submit tasks and set their own payments, which are often pennies for each task. This crowdsourcing project was initiated by Amazon as a way for users to find duplicate webpages, and soon it became a service for individuals to contract computer programmers and other individuals to finish tasks that computers are unable to accomplish. Since then this project has expanded from its original form; nowadays, there are people who will complete various Mechanical Turk projects as extra income on the side.
@@ -154,6 +154,8 @@ The infrastructure will be routinely monitored and will add additional RethinkDB
 The US IRS will likely see this as a [barter exchange](http://www.irs.gov/publications/p525/ar02.html#en_US_2014_publink1000229343). Because of this, it's imperative that the platform be properly incorporated overseas. We do not want our members to be required to identify themselves, submit social security numbers, or be reported with 1099-B forms. The goal of LegionWork is to build a world-wide platform and US residents must be able to compete with people in every other country that use the platform. 
 
 ## Financial Projections
-Unknown at the moment. The microwork industry is currently a 400+ million dollar a year industry, but it is mostly limited to US and Indian residents. By being open to workers all over the world, we can increase the labor pool. The question is if the task pool can expand at the same rate, despite machine learning and botnets. 
+Unknown at the moment. The microwork industry is currently a 400+ million dollar a year industry, but it is mostly limited to US and Indian residents. By being open to workers all over the world, we can increase the labor pool. The question is if the task pool can expand at the same rate, despite machine learning and botnets slowly taking out some of the repetitive tasks normally suited for microwork like this. 
+
+LegionWork will aim to take a 5% payment cut from the user-side of transactions, but a significant portion of that will go to paying for workers to validate work that other users have done. 
 
 More on this later. 
