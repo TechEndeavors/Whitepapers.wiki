@@ -21,6 +21,7 @@ v0.1 - July 14th 2015
 * [Paying Invoices](#paying-invoices)
 * [Development and Launch Schedule](#development-and-launch-schedule)
 * [Infrastructure](#infrastructure)
+* [Regulatory Information](#regulatory-information)
 * [Financial projections](#financial-projections)
 
 ---
@@ -148,6 +149,9 @@ The public API security level will routinely be set to "Essentially Off". The dy
 In the database, all data will be encrypted with bcrypt using keys stored in environmental variables on the API servers. The key used to encrypt each piece of data will be identified with a unique identifier allowing for regular and automated key rotation. 
 
 The infrastructure will be routinely monitored and will add additional RethinkDB or API or Web servers as necessary to deal with load requirements. 
+
+## Regulatory Information
+The US IRS will likely see this as a [http://www.irs.gov/publications/p525/ar02.html#en_US_2014_publink1000229343](barter exchange). Because of this, it's imperative that the platform be properly incorporated overseas. We do not want our members to be required to identify themselves, submit social security numbers, or be reported with 1099-B forms. The goal of LegionWork is to build a world-wide platform and US residents must be able to compete with people in every other country that use the platform. 
 
 ## Financial Projections
 Unknown at the moment. The microwork industry is currently a 400+ million dollar a year industry, but it is mostly limited to US and Indian residents. By being open to workers all over the world, we can increase the labor pool. The question is if the task pool can expand at the same rate, despite machine learning and botnets. 
