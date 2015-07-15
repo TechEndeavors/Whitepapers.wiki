@@ -1,5 +1,5 @@
 #LegionWork Whitepaper
-v0.17 - July 14th 2015
+v0.18 - July 15th 2015
 
 ### Table of Contents
 
@@ -12,6 +12,7 @@ v0.17 - July 14th 2015
 * [Employers](#employers)
 * [Charities](#charities)
 * [Seeding the service](#seeding-the-service)
+* [Examples of Microwork](#examples-of-microwork)
 * [Anticipated Difficulties](#anticipated-difficulties)
 * [Payment channels](#payment-channels)
 * [Internal currency](#internal-currency)
@@ -35,15 +36,13 @@ Crowdsourced microwork is not a new field. Neither are online wallets that store
 This will be the first payment platform that allows users to build a wallet balance directly from their time and labor. In essence, it's what's called a "Barter Exchange", but the crypto asset token powering the wallet system can be bought and sold on the open market.
 
 ## Competition
-Amazon Mechanical Turk allows workers to choose and perform simple tasks online, reporting directly though the platform to receive payments in exchange. A task can be as complex as algorithm writing or as simple as labelling photos or videos, describing products, or transcribing scanned documents. Employers submit tasks and set their own payments, which are often pennies for each task. This crowdsourcing project was initiated by Amazon as a way for users to find duplicate webpages, and soon it became a service for individuals to contract computer programmers and other individuals to finish tasks that computers are unable to accomplish. Since then this project has expanded from its original form; nowadays, there are people who will complete various Mechanical Turk projects as extra income on the side.
+*Amazon Mechanical Turk* allows workers to choose and perform simple tasks online, reporting directly though the platform to receive payments in exchange. A task can be as complex as algorithm writing or as simple as labelling photos or videos, describing products, or transcribing scanned documents. Employers submit tasks and set their own payments, which are often pennies for each task. This crowdsourcing project was initiated by Amazon as a way for users to find duplicate webpages, and soon it became a service for individuals to contract computer programmers and other individuals to finish tasks that computers are unable to accomplish. Since then this project has expanded from its original form; nowadays, there are people who will complete various Mechanical Turk projects as extra income on the side.
 
-LiveOps uses a distributed network of people to run a "Cloud Call Center", a virtual call center or contact center: contracted workers can answer calls and provide other call center facilities without the need for the physical building or equipment of a traditional call center. The Red Cross utilized this system successfully during Hurricane Katrina in 2005, to process 17,000+ calls without having to open or hire staff for a call center.
+*LiveOps* uses a distributed network of people to run a "Cloud Call Center", a virtual call center or contact center: contracted workers can answer calls and provide other call center facilities without the need for the physical building or equipment of a traditional call center. The Red Cross utilized this system successfully during Hurricane Katrina in 2005, to process 17,000+ calls without having to open or hire staff for a call center. LegionWork could easily be used to create an open call center for outbound calls and even inbound calls on some occasions. 
 
-A similar model is used by text message question-answering services like 63336. Researchers connect with the service at home and receive questions as they are submitted.
+A similar model is used by text message question-answering services like *63336*. Researchers connect with the service at home and receive questions as they are submitted. LegionWork could farm questions to research to workers.
 
-InnoCentive allows businesses to post problems and offer payment for answers. These questions are often far less simple than tasks posted on services like Mechanical Turk, and the payments are accordingly higher. For example: "Think you can find a way to prevent orange juice stored in see-through bottles from turning brown? There may be $20,000 in it for you."
-
-Samasource is a non-profit organization that allows people living in poverty the opportunity to complete microwork for a living wage. The service specializes in online content moderation, digital transcription, and data gathering and promotion.
+*Samasource* is a non-profit organization that allows people living in poverty the opportunity to complete microwork for a living wage. The service specializes in online content moderation, digital transcription, and data gathering and promotion. 
 
 All of these crowdsourced microwork platforms pay the worker directly. There are no platforms that let the users exchange their time for goods and services and there are no platforms that allow users to perform work on behalf of a charity. 
 
@@ -70,6 +69,22 @@ Verified charities can submit microwork to be performed with a 0 payment value a
 
 ## Seeding the Service
 Most successful platforms seed their ecosystem with content in order to make users not feel like it's a ghost-town. LegionWork is no different. The good news is that there is plenty of things to seed the service with that will benefit LegionWork directly. Account verification tasks can be outsourced to our own workers, as well as marketing and PR tasks. Additionally, microwork tasks can be used to have workers contact potential sites and services as well as research and contact potential sources of microwork. 
+
+## Examples of Microwork
+* Content moderation
+* Outgoing phone calls
+* Tagging content or photos
+* Content creation
+* Transcription
+* Translation
+* Social media posting
+* Link creation
+* Upvoting or liking content
+* Surveys
+* Human-powered OCR
+* Giving feedback
+* Research
+* Cleaning or normalizing data formats
 
 ## Anticipated Difficulties
 The development of this can be done with a low burn rate, but LegionWork will require external funding or crowdfunding to pay for the seeded work that we wish users to perform. 
