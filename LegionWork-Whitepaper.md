@@ -1,5 +1,5 @@
 #LegionWork Whitepaper
-v0.16 - July 14th 2015
+v0.17 - July 14th 2015
 
 ### Table of Contents
 
@@ -32,7 +32,7 @@ LegionWork is a platform that allows individuals to donate time to charitable ca
 ## Market Need
 Crowdsourced microwork is not a new field. Neither are online wallets that store values. There are no services that combine the two. Microwork providers are usually restricted to specific regions due to various hiring restrictions. Online wallets are typically only useful to people who already have bank accounts or who find alternative ways to fund their account by converting funds with complicated procedures. 
 
-This will be the first payment platform that allows users to build a wallet balance directly from their time and labor. In essence, it's what's called a "Barter Exchange", but allows credits to be purchased by the people who list work in the job queue. 
+This will be the first payment platform that allows users to build a wallet balance directly from their time and labor. In essence, it's what's called a "Barter Exchange", but the crypto asset token powering the wallet system can be bought and sold on the open market.
 
 ## Competition
 Amazon Mechanical Turk allows workers to choose and perform simple tasks online, reporting directly though the platform to receive payments in exchange. A task can be as complex as algorithm writing or as simple as labelling photos or videos, describing products, or transcribing scanned documents. Employers submit tasks and set their own payments, which are often pennies for each task. This crowdsourcing project was initiated by Amazon as a way for users to find duplicate webpages, and soon it became a service for individuals to contract computer programmers and other individuals to finish tasks that computers are unable to accomplish. Since then this project has expanded from its original form; nowadays, there are people who will complete various Mechanical Turk projects as extra income on the side.
