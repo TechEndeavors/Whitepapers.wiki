@@ -1,5 +1,5 @@
 #LegionWork Whitepaper
-v0.18 - July 15th 2015
+v0.19 - July 16th 2015
 
 ### Table of Contents
 
@@ -12,7 +12,9 @@ v0.18 - July 15th 2015
 * [Employers](#employers)
 * [Charities](#charities)
 * [Seeding the service](#seeding-the-service)
-* [Examples of Microwork](#examples-of-microwork)
+* [Employer Examples](#employer-examples)
+* [Merchant Examples](#merchant-examples)
+* [Worker Examples](#worker-examples) 
 * [Anticipated Difficulties](#anticipated-difficulties)
 * [Payment channels](#payment-channels)
 * [Internal currency](#internal-currency)
@@ -70,7 +72,8 @@ Verified charities can submit microwork to be performed with a 0 payment value a
 ## Seeding the Service
 Most successful platforms seed their ecosystem with content in order to make users not feel like it's a ghost-town. LegionWork is no different. The good news is that there is plenty of things to seed the service with that will benefit LegionWork directly. Account verification tasks can be outsourced to our own workers, as well as marketing and PR tasks. Additionally, microwork tasks can be used to have workers contact potential sites and services as well as research and contact potential sources of microwork. 
 
-## Examples of Microwork
+## Employer Examples
+Many employers would benefit from LegionWork to outsource work such as:
 * Content moderation
 * Outgoing phone calls
 * Tagging content or photos
@@ -86,8 +89,32 @@ Most successful platforms seed their ecosystem with content in order to make use
 * Research
 * Cleaning or normalizing data formats
 
+## Merchant Examples
+Many merchants have difficulty getting payment processing for their businesses because of their geographic locale, the fact that they are not "big enough" for banking services, or due to the nature of their business. LegionWork is ideally suited for them. LegionWork is also suites for traditional merchants to allow them to target customers that do not typically have access to traditional banking or payment services, or who simply want to have an additional level of anonymity between them and the merchant
+
+* Artists and artisans
+* Content Creators
+* Adult websites and performers
+* "Piracy" sites and services
+* "Darknet" services
+* Streaming media providers
+* Classified and marketplace websites that charge for posting ads
+* Newspapers and other online content aggregators who have paywalls
+* Hosting service providers
+
+## Worker Examples
+* People who want to keep busy during breaks at work and earn credits
+* People in regional economies suffering from financial problems
+* People who are unable to work because of their age
+* People who are disabled and are unable to work traditional jobs
+* People without access to traditional banking
+* People who wish to earn credits that can be applied to goods and services but who wish to maintain anonymity. 
+
+
 ## Anticipated Difficulties
 The development of this can be done with a low burn rate, but LegionWork will require external funding or crowdfunding to pay for the seeded work that we wish users to perform. 
+
+LegionWork also needs to find the right legal jurisdiction to incorporate that is friendly to cryptocurrency and cryptoassets, that doesn't have significant restrictions on reporting worker income, and who doesn't have any laws requiring our users to prove their identity. 
 
 ## Payment Channels
 Initially, purchase of work tokens and payment distribution to businesses, services, and charities will be with Bitcoin. We can explore other payment channels at a later point. 
