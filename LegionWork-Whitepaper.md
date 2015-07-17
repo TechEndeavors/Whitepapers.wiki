@@ -1,5 +1,5 @@
 #LegionWork Whitepaper
-v0.19 - July 16th 2015
+v0.20 - July 17th 2015
 
 ### Table of Contents
 
@@ -54,7 +54,11 @@ Any and every business is welcome to use the payment platform. LegionWork does n
 In order to use LegionWork as a payment system, the merchant will need to use our payment gateway API. We intend to have several shopping cart plugins available.
 
 ## Workers
-Any and every individual is welcome to use the platform to participate in work. Since we do not need to interface with the legacy banking system, we do not need to identify users. 
+Any and every individual is welcome to use the platform to participate in work. We do not discriminate against users based on location, age, gender, race, or politics. 
+
+Since we do not need to interface with the legacy banking system, we are not required to identify workers. Despite that, there are some optional benefits that workers can receive for giving us personal information about themselves. For instance, if a worker provides information to prove their current location, it'll open up work suited for specific regions. If they validate their phone number, it'll open up work that might be tailored specifically for phone calls in their region. 
+
+Workers can also take aptitude tests to prove special skills that qualifies or gives them higher priority for specialized work. Since statistics are generated regarding the quality of the work the worker accomplishes it would be against their own interest to have someone else take the aptitude tests.  
 
 ## Worker Suitability
 Workers can optionally prove information about themselves to show specializations or expertise on their profile, which can unlock more advanced tasks, but their identity and specifics about those verified specializations is never shared with businesses or employers. 
@@ -65,6 +69,10 @@ User submitted information that requires human processing is verified through th
 
 ## Employers
 In the beginning, LegionWork will require employers to purchase credits to list microtasks by using Bitcoin. Employers that are also Businesses that provide goods and services can build a credit balance based on their customers transactions through the platform. We will open up purchasing of credits using other payment methods eventually, but it'll likely require a higher level of account verification.  
+
+Employers that list work are asked to estimate how long the work will take to accomplish. Statistics are generated for the job (if it's a job that is listed often) to show how long users spend doing the job to see if the estimate is correct. As an example, if an employer lists 1000 identical jobs of tagging photos and estimates that each job will take 30 seconds, but workers tend to complete the job at an average length of time of 20 seconds, that information is listed publicly. Work that takes less time to accomplish on average than what the job pays will tend to be completed more quickly. If the employer estimates that it'll take 30 seconds but it takes on average 45 seconds to complete, those jobs will end up being less desirable and the employer will have to decide if they want to adjust the pay scale or to just wait longer for the work to be completed. 
+
+Employers also have the opportunity to tip workers additional time units after a job is completed. They can also arrange for different payments for work depending on users experience points in the field.
 
 ## Charities
 Verified charities can submit microwork to be performed with a 0 payment value and microworkers can choose to perform the tasks gratis. Charities can also receive cashed out minutes as donations that are converted to BTC. 
